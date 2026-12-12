@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festivo - College Event Portal</title>
+    <link rel="stylesheet" href="project1.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">✦ Festivo</h2>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#announcements">Updates</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#register" class="nav-button">Register Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">ABES COLLEGE FESTIVAL 2026</p>
+            <h1>Welcome to <span>Festivo!</span></h1>
+            <h2>The Ultimate College Festival</h2>
+            <p>
+                Celebrate talent, creativity and technology.
+                Be a part of amazing events and unforgettable memories!
+            </p>
+
+            <a href="#events" class="btn">Explore Events →</a>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="section" id="events">
+        <div class="section-title">
+            <p>DISCOVER YOUR TALENT</p>
+            <h2>Our <span>Events</span></h2>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="cultural">Cultural</button>
+            <button class="filter" data-filter="technical">Technical</button>
+            <button class="filter" data-filter="creative">Creative</button>
+        </div>
+
+        <div class="event-container">
+
+            <div class="event-card" data-category="cultural">
+                <div class="event-img music">♫</div>
+                <div class="event-info">
+                    <h3>Battle of Bands</h3>
+                    <p>Show your musical talent and rock the stage!</p>
+                    <small>📅 17 December 2026</small>
+                    <small>📍 Main Auditorium</small>
+                    <a href="#register" class="event-link" data-event="Battle of Bands">Register Now →</a>
+                </div>
+            </div>
+
+            <div class="event-card" data-category="cultural">
+                <div class="event-img dance">✦</div>
+                <div class="event-info">
+                    <h3>Dance Competition</h3>
+                    <p>Move, groove and show your dancing skills.</p>
+                    <small>📅 18 December 2026</small>
+                    <small>📍 Open Air Stage</small>
+                    <a href="#register" class="event-link" data-event="Dance Competition">Register Now →</a>
+                </div>
+            </div>
+
+            <div class="event-card" data-category="technical">
+                <div class="event-img coding">&lt;/&gt;</div>
+                <div class="event-info">
+                    <h3>Hackathon</h3>
+                    <p>Build innovative ideas and solve real problems.</p>
+                    <small>📅 19 December 2026</small>
+                    <small>📍 Computer Lab</small>
+                    <a href="#register" class="event-link" data-event="Hackathon">Register Now →</a>
+                </div>
+            </div>
+
+            <div class="event-card" data-category="creative">
+                <div class="event-img art">✎</div>
+                <div class="event-info">
+                    <h3>Art Competition</h3>
+                    <p>Show your creativity through colours and art.</p>
+                    <small>📅 20 December 2026</small>
+                    <small>📍 Art Block</small>
+                    <a href="#register" class="event-link" data-event="Art Competition">Register Now →</a>
+                </div>
+            </div>
+
+            <div class="event-card" data-category="technical">
+                <div class="event-img quiz">?</div>
+                <div class="event-info">
+                    <h3>Quiz Competition</h3>
+                    <p>Test your knowledge and win exciting prizes.</p>
+                    <small>📅 19 December 2026</small>
+                    <small>📍 Seminar Hall</small>
+                    <a href="#register" class="event-link" data-event="Quiz Competition">Register Now →</a>
+                </div>
+            </div>
+
+            <div class="event-card" data-category="creative">
+                <div class="event-img photo">◎</div>
+                <div class="event-info">
+                    <h3>Photography</h3>
+                    <p>Capture beautiful moments of the festival.</p>
+                    <small>📅 20 December 2026</small>
+                    <small>📍 College Campus</small>
+                    <a href="#register" class="event-link" data-event="Photography">Register Now →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration section" id="register">
+        <div class="section-title">
+            <p>JOIN THE CELEBRATION</p>
+            <h2>Event <span>Registration</span></h2>
+        </div>
+
+        <form id="registrationForm" class="form-box">
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>College ID</label>
+            <input type="text" id="collegeId" placeholder="Enter college ID" required>
+
+            <label>Year</label>
+            <select id="year" required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <label>Select Event</label>
+            <select id="eventName" required>
+                <option value="">Choose an event</option>
+                <option>Battle of Bands</option>
+                <option>Dance Competition</option>
+                <option>Hackathon</option>
+                <option>Art Competition</option>
+                <option>Quiz Competition</option>
+                <option>Photography</option>
+            </select>
+
+            <button type="submit" class="btn submit-btn">Register Now →</button>
+            <p id="registrationMessage"></p>
+        </form>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="section" id="schedule">
+        <div class="section-title">
+            <p>PLAN YOUR EXPERIENCE</p>
+            <h2>Event <span>Schedule</span></h2>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Event</th>
+                    <th>Time</th>
+                    <th>Venue</th>
+                </tr>
+                <tr>
+                    <td>17 Dec 2026</td>
+                    <td>Battle of Bands</td>
+                    <td>10 AM - 1 PM</td>
+                    <td>Main Auditorium</td>
+                </tr>
+                <tr>
+                    <td>18 Dec 2026</td>
+                    <td>Dance Competition</td>
+                    <td>12 PM - 3 PM</td>
+                    <td>Open Air Stage</td>
+                </tr>
+                <tr>
+                    <td>19 Dec 2026</td>
+                    <td>Hackathon</td>
+                    <td>9 AM - 5 PM</td>
+                    <td>Computer Lab</td>
+                </tr>
+                <tr>
+                    <td>19 Dec 2026</td>
+                    <td>Quiz Competition</td>
+                    <td>2 PM - 4 PM</td>
+                    <td>Seminar Hall</td>
+                </tr>
+                <tr>
+                    <td>20 Dec 2026</td>
+                    <td>Art Competition</td>
+                    <td>11 AM - 2 PM</td>
+                    <td>Art Block</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-title">
+            <p>OUR BEAUTIFUL MEMORIES</p>
+            <h2>Event <span>Gallery</span></h2>
+        </div>
+
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600" alt="Music festival">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600" alt="Concert">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Art event">
+            <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=600" alt="College celebration">
+        </div>
+    </section>
+
+    <!-- Announcements -->
+    <section class="announcement section" id="announcements">
+        <div class="section-title">
+            <p>STAY UPDATED</p>
+            <h2>Latest <span>Announcements</span></h2>
+        </div>
+
+        <div class="announcement-card">
+            <h3>🎉 Festivo 2026 Registration is Open!</h3>
+            <p>Students can now register for their favourite college festival events.</p>
+        </div>
+
+        <div class="announcement-card">
+            <h3>📢 Important Update</h3>
+            <p>Event schedules and venue details are available on this website.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="section-title">
+            <p>GET IN TOUCH</p>
+            <h2>Contact <span>Us</span></h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-details">
+                <h3>Have Questions?</h3>
+                <p>Feel free to contact our event management team.</p>
+                <p>✉ festivo@college.edu</p>
+                <p>☎ +91 98765 43210</p>
+                <p>📍 ABES Engineering College, Ghaziabad</p>
+            </div>
+
+            <form id="contactForm" class="form-box">
+                <label>Your Name</label>
+                <input type="text" id="contactName" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="contactEmail" placeholder="Enter your email" required>
+
+                <label>Subject</label>
+                <input type="text" id="subject" placeholder="Enter subject" required>
+
+                <label>Message</label>
+                <textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn submit-btn">Send Message →</button>
+                <p id="contactMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>✦ Festivo</h2>
+        <p>Celebrate • Participate • Create Memories</p>
+        <p>© 2026 Festivo College Festival. All Rights Reserved.</p>
+    </footer>
+
+    <script src="project1.js"></script>
+</body>
+</html>
